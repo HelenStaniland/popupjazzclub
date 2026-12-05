@@ -68,9 +68,11 @@ export default function EventsPage() {
                     {event.time ? (
                       <p className="mt-2 text-sm text-cream-muted">{event.time}</p>
                     ) : null}
-                    <p className="mt-3 max-w-xl text-sm leading-relaxed text-cream-muted">
-                      {event.description}
-                    </p>
+                    <div className="mt-3 max-w-xl space-y-3 text-sm leading-relaxed text-cream-muted">
+                      {event.description.split(/\n\n+/).map((paragraph) => (
+                        <p key={paragraph}>{paragraph}</p>
+                      ))}
+                    </div>
                   </div>
                   <div className="shrink-0">
                     {event.status === "Sold out" ? (

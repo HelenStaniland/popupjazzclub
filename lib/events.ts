@@ -25,6 +25,17 @@ export const upcomingEvents: UpcomingEvent[] = [
     time: "7:30pm - 10:30pm",
     ticketNote: "Tickets £8 (excluding booking fee)",
   },
+  {
+    date: "Saturday 20 February 2027",
+    startsOn: "2027-02-20",
+    title: "A Little Love, A Lot of Jazz",
+    description:
+      "An open, welcoming evening of vocal jazz — local singers, the house band and candlelit tables, with a sprinkling of love songs in a nod to Valentine’s Day.\n\nThere’s no bar, so bring your own wine, beer or other drinks and we’ll provide the glasses, ice, ice buckets, bottle openers and a speakeasy atmosphere!",
+    status: "On sale",
+    ticketUrl: "https://www.tickettailor.com/events/popupjazzclub/2570914",
+    time: "7:30pm - 10:30pm",
+    ticketNote: "Tickets £8 (excluding booking fee)",
+  },
 ];
 
 export const NEXT_EVENT_PATH = "/events";
